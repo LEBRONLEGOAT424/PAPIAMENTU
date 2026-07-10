@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Papiamento: The Complete Course</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen">
+
+    <nav class="bg-slate-800 border-b border-slate-700 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Papiamento Akademia</span>
+            <div class="space-x-1 md:space-x-2 text-sm">
+                <button onclick="switchTab('overview')" class="tab-btn px-3 py-1.5 rounded-lg bg-blue-600 text-white font-medium">Overview</button>
+                <button onclick="switchTab('grammar')" class="tab-btn px-3 py-1.5 rounded-lg hover:bg-slate-700 text-slate-300 font-medium">Grammar</button>
+                <button onclick="switchTab('verbs')" class="tab-btn px-3 py-1.5 rounded-lg hover:bg-slate-700 text-slate-300 font-medium">Verbs & Tenses</button>
+                <button onclick="switchTab('vocab')" class="tab-btn px-3 py-1.5 rounded-lg hover:bg-slate-700 text-slate-300 font-medium">Vocab Game</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 py-8">
+
+        <section id="overview" class="tab-content active space-y-8">
+            <div class="bg-gradient-to-br from-slate-800 to-slate-800/50 p-6 rounded-2xl border border-slate-700">
+                <h1 class="text-3xl font-extrabold mb-2 text-cyan-400">Welcome to Your Full Papiamento Course</h1>
+                <p class="text-slate-300 leading-relaxed">Papiamento is a beautiful, expressive Afro-Portuguese Creole language spoken in the ABC islands. Because it borrows heavily from Spanish, Portuguese, Dutch, and African languages, you will find it surprisingly intuitive to master once you learn the core building blocks.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-5 bg-slate-800/60 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-lg text-blue-400 mb-2">1. Grammar Structure</h3>
+                    <p class="text-sm text-slate-400">No complex gender agreements like Spanish! Nouns are gender-neutral.</p>
+                </div>
+                <div class="p-5 bg-slate-800/60 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-lg text-emerald-400 mb-2">2. Verb Tenses</h3>
+                    <p class="text-sm text-slate-400">Verbs never change their endings. You change the tense using simple prefix words.</p>
+                </div>
+                <div class="p-5 bg-slate-800/60 rounded-xl border border-slate-700">
+                    <h3 class="font-bold text-lg text-purple-400 mb-2">3. Vocabulary</h3>
+                    <p class="text-sm text-slate-400">Master the top 200 words and you can hold a fluent conversation anywhere on the islands.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="grammar" class="tab-content space-y-6">
+            <h2 class="text-2xl font-bold text-cyan-400">Core Grammar Guide</h2>
+            
+            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 space-y-4">
+                <h3 class="text-xl font-semibold text-slate-200">Pronouns (The People)</h3>
+                <div class="grid grid-cols-2 gap-4 text-sm">
+                    <div class="bg-slate-900 p-3 rounded"><strong>Ami / Mi</strong> — I / Me</div>
+                    <div class="bg-slate-900 p-3 rounded"><strong>Abo / Bo</strong> — You (Singular)</div>
+                    <div class="bg-slate-900 p-3 rounded"><strong>E</strong> — He / She / It</div>
+                    <div class="bg-slate-900 p-3 rounded"><strong>Nos</strong> — We / Us</div>
+                    <div class="bg-slate-900 p-3 rounded"><strong>Boso</strong> — You (Plural)</div>
+                    <div class="bg-slate-900 p-3 rounded"><strong>Nan</strong> — They / Them</div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+                <h3 class="text-xl font-semibold text-slate-200 mb-3">Plural Nouns Made Simple</h3>
+                <p class="text-slate-300 text-sm mb-3">To make a noun plural in Papiamento, you simply add the word <strong>"nan"</strong> to the end of it.</p>
+                <ul class="list-disc list-inside text-sm text-slate-400 space-y-1">
+                    <li><span class="text-emerald-400">Cas</span> (House) &rarr; <span class="text-emerald-400">Casnan</span> (Houses)</li>
+                    <li><span class="text-emerald-400">Cachó</span> (Dog) &rarr; <span class="text-emerald-400">Cachónan</span> (Dogs)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="verbs" class="tab-content space-y-6">
+            <h2 class="text-2xl font-bold text-emerald-400">Mastering Verbs & Tenses</h2>
+            <p class="text-slate-300">Unlike European languages, verbs in Papiamento do not conjugate. The verb <strong>"Traha" (to work)</strong> stays exactly the same. You just change the indicator particle in front of it:</p>
+
+            <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700">
+                <div class="p-4 bg-slate-700 font-bold text-slate-100">The Ultimate Tense Matrix (Example: Traha)</div>
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-slate-800 border-b border-slate-700 text-slate-400">
+                        <tr>
+                            <th class="p-4">Tense</th>
+                            <th class="p-4">Particle</th>
+                            <th class="p-4">Papiamento Example</th>
+                            <th class="p-4">English Meaning</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-700 text-slate-300">
+                        <tr>
+                            <td class="p-4 font-semibold">Present Continuous</td>
+                            <td class="p-4 text-emerald-400">ta</td>
+                            <td class="p-4 font-mono text-cyan-400">Mi ta traha</td>
+                            <td class="p-4">I am working / I work</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">Past Tense</td>
+                            <td class="p-4 text-emerald-400">a</td>
+                            <td class="p-4 font-mono text-cyan-400">Mi a traha</td>
+                            <td class="p-4">I worked / I have worked</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">Future Tense</td>
+                            <td class="p-4 text-emerald-400">lo</td>
+                            <td class="p-4 font-mono text-cyan-400">Lo mi traha *</td>
+                            <td class="p-4">I will work</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 font-semibold">Past Continuous</td>
+                            <td class="p-4 text-emerald-400">tabata</td>
+                            <td class="p-4 font-mono text-cyan-400">Mi tabata traha</td>
+                            <td class="p-4">I was working / used to work</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-500 italic">* Note: "Lo" uniquely shifts to the very beginning of the pronoun phrase for future tense sentences.</p>
+        </section>
+
+        <section id="vocab" class="tab-content space-y-6">
+            <h2 class="text-2xl font-bold text-purple-400">Comprehensive Vocabulary Vault</h2>
+            <p class="text-slate-300 text-sm">Filter through modules to expand your lexicon completely.</p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+                <button onclick="loadCategory('all')" class="cat-btn px-3 py-1 bg-purple-600 rounded text-xs font-bold text-white">All Words</button>
+                <button onclick="loadCategory('nature')" class="cat-btn px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded text-xs">Nature & World</button>
+                <button onclick="loadCategory('actions')" class="cat-btn px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded text-xs">Action Verbs</button>
+                <button onclick="loadCategory('time')" class="cat-btn px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded text-xs">Time & Days</button>
+            </div>
+
+            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 flex flex-col items-center">
+                <div id="flashcard" onclick="flipCard()" class="w-80 h-48 bg-gradient-to-br from-purple-600 to-indigo-700 rounded-xl shadow-2xl flex flex-col items-center justify-center p-6 cursor-pointer transform transition-transform duration-300 hover:scale-105 mb-6 text-center">
+                    <span id="card-category" class="text-xs uppercase tracking-widest text-purple-200 mb-2 opacity-75">Category</span>
+                    <p id="card-text" class="text-white text-3xl font-bold">Loading...</p>
+                </div>
+
+                <div class="flex gap-4">
+                    <button onclick="prevCard()" class="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg font-semibold text-sm">Back</button>
+                    <button onclick="flipCard()" class="bg-indigo-600 hover:bg-indigo-500 px-4 py-2 rounded-lg font-semibold text-sm">Flip Card</button>
+                    <button onclick="nextCard()" class="bg-slate-700 hover:bg-slate-600 px-4 py-2 rounded-lg font-semibold text-sm">Next</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // Massive Lexicon Master Dataset
+        const fullDictionary = [
+            { pap: "Laman", eng: "The Sea / Ocean", cat: "nature" },
+            { pap: "Sua", eng: "Brother-in-law (commonly used as 'bro' or 'dude')", cat: "nature" },
+            { pap: "Biento", eng: "Wind", cat: "nature" },
+            { pap: "Shelo", eng: "Sky / Heaven", cat: "nature" },
+            { pap: "Papia", eng: "To speak / talk", cat: "actions" },
+            { pap: "Skirbi", eng: "To write", cat: "actions" },
+            { pap: "Core", eng: "To run / drive", cat: "actions" },
+            { pap: "Duna", eng: "To give", cat: "actions" },
+            { pap: "Awe", eng: "Today", cat: "time" },
+            { pap: "Mañan", eng: "Tomorrow", cat: "time" },
+            { pap: "Ayer", eng: "Yesterday", cat: "time" },
+            { pap: "Awor", eng: "Now", cat: "time" }
+        ];
+
+        let activePool = [...fullDictionary];
+        let index = 0;
+        let showingTranslation = false;
+
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.className = "tab-btn px-3 py-1.5 rounded-lg hover:bg-slate-700 text-slate-300 font-medium");
+            
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.className = "tab-btn px-3 py-1.5 rounded-lg bg-blue-600 text-white font-medium";
+        }
+
+        function loadCategory(category) {
+            // Update active category buttons styling
+            document.querySelectorAll('.cat-btn').forEach(btn => btn.className = "cat-btn px-3 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded text-xs");
+            event.currentTarget.className = "cat-btn px-3 py-1 bg-purple-600 text-white rounded text-xs font-bold";
+
+            if (category === 'all') {
+                activePool = [...fullDictionary];
+            } else {
+                activePool = fullDictionary.filter(word => word.cat === category);
+            }
+            index = 0;
+            renderCard();
+        }
+
+        function renderCard() {
+            showingTranslation = false;
+            if(activePool.length === 0) return;
+            document.getElementById('card-category').innerText = activePool[index].cat;
+            document.getElementById('card-text').innerText = activePool[index].pap;
+            document.getElementById('flashcard').className = "w-80 h-48 bg-gradient-to-br from-purple-600 to-indigo-700 rounded-xl shadow-2xl flex flex-col items-center justify-center p-6 cursor-pointer transform transition-transform duration-300 hover:scale-105 mb-6 text-center";
+        }
+
+        function flipCard() {
+            if(activePool.length === 0) return;
+            showingTranslation = !showingTranslation;
+            if(showingTranslation) {
+                document.getElementById('card-text').innerText = activePool[index].eng;
+                document.getElementById('flashcard').className = "w-80 h-48 bg-gradient-to-br from-emerald-600 to-teal-700 rounded-xl shadow-2xl flex flex-col items-center justify-center p-6 cursor-pointer transform transition-transform duration-300 hover:scale-105 mb-6 text-center";
+            } else {
+                renderCard();
+            }
+        }
+
+        function nextCard() {
+            if(activePool.length === 0) return;
+            index = (index + 1) % activePool.length;
+            renderCard();
+        }
+
+        function prevCard() {
+            if(activePool.length === 0) return;
+            index = (index - 1 + activePool.length) % activePool.length;
+            renderCard();
+        }
+
+        // Run setup on execution
+        renderCard();
+    </script>
+</body>
+</html>
